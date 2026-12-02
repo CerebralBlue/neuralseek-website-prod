@@ -1,0 +1,1 @@
+import{M as e,dn as t,tt as n,ur as r}from"./index-Dp-49RQM.js";import{t as i}from"./LegalDocument-CvN4Y6Gl.js";var a=r();function o(){let{doc:r}=e.useLoaderData();return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsx)(n,{}),(0,a.jsx)(`main`,{id:`main`,children:(0,a.jsx)(i,{doc:r,titleId:`terms-title`})}),(0,a.jsx)(t,{})]})}export{o as component};
