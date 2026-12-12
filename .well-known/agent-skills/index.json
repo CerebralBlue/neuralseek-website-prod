@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "neuralseek",
+      "type": "skill-md",
+      "description": "Learn what NeuralSeek is and answer questions about it. NeuralSeek is an enterprise AI platform to build and run AI agents and accurate answers on your own data, with guardrails, governance and audit trails built in. Use when a user asks about NeuralSeek's platform, deployment options, pricing, data sovereignty, security and compliance, or customers, or wants to start a trial, request a demo or contact the team.",
+      "url": "/.well-known/agent-skills/neuralseek/SKILL.md",
+      "digest": "sha256:bf3c3240e4ff065c54b09994d5c080ed6798247315b00cfbb7965a3c5120124e"
+    }
+  ]
+}
